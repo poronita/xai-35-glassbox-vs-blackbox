@@ -1,0 +1,74 @@
+[
+  {
+    "data": "cancer",
+    "model": "depth 3 tree",
+    "accuracy": 0.905,
+    "spread": 0.0309
+  },
+  {
+    "data": "cancer",
+    "model": "logistic",
+    "accuracy": 0.9824,
+    "spread": 0.0097
+  },
+  {
+    "data": "cancer",
+    "model": "random forest",
+    "accuracy": 0.9631,
+    "spread": 0.017
+  },
+  {
+    "data": "cancer",
+    "model": "boosting",
+    "accuracy": 0.9666,
+    "spread": 0.0118
+  },
+  {
+    "data": "wine",
+    "model": "depth 3 tree",
+    "accuracy": 0.9098,
+    "spread": 0.0573
+  },
+  {
+    "data": "wine",
+    "model": "logistic",
+    "accuracy": 0.9833,
+    "spread": 0.0222
+  },
+  {
+    "data": "wine",
+    "model": "random forest",
+    "accuracy": 0.983,
+    "spread": 0.0228
+  },
+  {
+    "data": "wine",
+    "model": "boosting",
+    "accuracy": 0.9717,
+    "spread": 0.0181
+  },
+  {
+    "data": "digits",
+    "model": "depth 3 tree",
+    "accuracy": 0.4719,
+    "spread": 0.0203
+  },
+  {
+    "data": "digits",
+    "model": "logistic",
+    "accuracy": 0.9649,
+    "spread": 0.0084
+  },
+  {
+    "data": "digits",
+    "model": "random forest",
+    "accuracy": 0.9772,
+    "spread": 0.0057
+  },
+  {
+    "data": "digits",
+    "model": "boosting",
+    "accuracy": 0.9727,
+    "spread": 0.0048
+  }
+]
