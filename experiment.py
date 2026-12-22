@@ -31,7 +31,7 @@ def run():
     table = pd.DataFrame(rows)
     fig, ax = plt.subplots(figsize=(8, 4.5))
     table.pivot(index="data", columns="model", values="accuracy").plot.bar(ax=ax, rot=0)
-    ax.set_ylim(0.5, 1.02)
+    ax.set_ylim(0, 1.05)  # start at zero, the small tree scores under 0.5 on digits
     ax.legend(fontsize=8, loc="lower right")
     return table, fig
 
